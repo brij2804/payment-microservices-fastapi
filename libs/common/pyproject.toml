@@ -1,0 +1,23 @@
+[project]
+name = "pay-common"
+version = "0.1.0"
+description = "Shared library for the payment microservices (error envelope, auth, middleware, pagination, ids)."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "sqlalchemy[asyncio]>=2.0",
+    "greenlet>=3.0",
+    "python-jose[cryptography]>=3.3",
+    "httpx>=0.27",
+    "redis>=5.0",
+    "tenacity>=8.2",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pay_common*"]
